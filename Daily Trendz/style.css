@@ -3,6 +3,7 @@
     padding: 0;
     box-sizing:border-box;
     scroll-behavior: smooth;
+    user-select:auto;
 }
 
 body{
@@ -194,10 +195,10 @@ main{
 
  .search{
     display: block;
-    margin-left:200px;
+    margin-left:55px;
     width:330px;
     float:right;
-    padding: 10px 0px;
+    padding: 10px 20px;
     }
 
     .srch{
