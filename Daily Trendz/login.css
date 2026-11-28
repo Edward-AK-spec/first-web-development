@@ -36,9 +36,7 @@ body{
     width: 300px;
     height: auto;
 }
-.pictures{
-     
-}
+
 .login_picture{
     width: 500px;
     height: 420px;
@@ -87,10 +85,12 @@ input[type=email], input[type=password], .sign_in, .googleBtn, .createAccout{
     color: rgb(12, 131, 216);
     text-decoration: none;
     padding-bottom: 3px;
+    font-size: 12px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
 .password_section a:hover{
-    color:rgb(96, 9, 116)
+    color:rgb(115, 4, 139)
 }
 
 input[type=password]{
