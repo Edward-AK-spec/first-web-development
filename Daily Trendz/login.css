@@ -120,6 +120,10 @@ input[type=password]{
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-weight: lighter;
 }
+input[type=checkbox]{
+    margin-bottom: 20px;
+    font-size: 500px;
+}
 
 .sign_in{
     background-color: rgb(37, 39, 37);
@@ -166,23 +170,23 @@ span1{
     cursor: pointer;
 }
 input[type=email]:hover{
-    background-color: rgb(237, 230, 230);
+    background-color: rgb(240, 233, 233);
 }
 input[type=password]:hover{
-    background-color: rgb(237, 230, 230);
+   background-color: rgb(240, 233, 233);
 }
 .createAccout:hover{
     background-color: rgb(206, 171, 83)
 }
 .showBtn:hover{
-     background-color: rgb(237, 230, 230);
+     background-color: rgb(240, 233, 233);
 }
 .sign_in:hover{
     background-color: rgb(58, 55, 55);
 }
 
 .googleBtn:hover{
-    background-color: rgb(237, 230, 230);
+    background-color: rgb(240, 233, 233);
 }
 
 
