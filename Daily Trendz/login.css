@@ -27,7 +27,6 @@ body{
     gap: 50px;
     box-shadow: 3px 2px 10px rgb(222, 220, 220);
     border-radius: 10px;
-
 }
 
 .pictures p{
@@ -40,8 +39,9 @@ body{
 .login_picture{
     width: 500px;
     height: 420px;
-    object-fit: cover;
+    object-fit: fill;
     border-radius: 15px;
+    
    
 }
 form{
