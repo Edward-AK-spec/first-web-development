@@ -29,20 +29,38 @@
                 <div class="sec-cont">
                 <h3>Create an account</h3>
 
-                <div class="errorMsg" id="displayMsg"></div>
+                <div class="errorMsg" id="displayMsg">Hello</div>
+                  
+                  
+                    
+                 <div class="nameWrapper">
+                    <div class="firstnameWrapper">
+                        <label for="firstName">Firstname</label><br>
+                        <input type="text" name="Firstname" id="firstName" placeholder="John">
+                    </div>
+                    <div class="lastnameWrapper">
+                        <label for="lastName">Lastname</label><br>
+                        <input type="text" name="lastname" id="lastName" placeholder="Doe">
+                    </div>
+                </div><br>
+                
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="dateOfBirth"><br>
 
                 <label for="email">Email</label><br>
                 <input type="email" id="email" placeholder="User@gmail.com" autocomplete="email"><br><br>
+                <div class="passwordWrapper">
+                      <label for="userPass">Password</label> <span><a href="#">Forget Password</a></span>
+                </div>
+               
 
-                <label for="userPass">Password</label><br>
-                <input type="password" id="userPass" placeholder="............" autocomplete="current-password"><br><br>
+                <input type="password" id="userPass" placeholder="*********" autocomplete="current-password"><br><br>
+                <button class="createbtn" type="button" id="signUp">Create a new account</button><br><br>
 
-                <button class="login_btn" id="login" type="button">Log in</button><br><br>
-
-                <span><a href="#">Forget password</a></span><br><br>
+                
 
                 <hr><br>
-                <button class="createbtn" type="button" id="signUp">Create a new account</button><br><br>
+                
                
                 </div>
             </div>
