@@ -38,7 +38,7 @@ body{
 
 .login_picture{
     width: 500px;
-    height: 420px;
+    height: 435px;
     object-fit: fill;
     border-radius: 15px;
     
@@ -60,7 +60,14 @@ form label{
     color: black;
 }
 
-input[type=email], input[type=password], .sign_in, .googleBtn, .createAccout{
+.smsBox{
+    font-size: 12px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: red;
+    padding-bottom: 5px;
+}
+
+input[type=email], input[type=password], .sign_in, .googleBtn, .createAccount{
     padding: 10px;
     width: 250px;
     height: 40px;
@@ -162,8 +169,8 @@ span1{
     color: black;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
-.createAccout{
-    background-color: goldenrod;
+.createAccount{
+     background-color: rgb(236, 194, 89);
     color: white;
     border-bottom:  0px;
     border-top:0px;
@@ -175,7 +182,7 @@ input[type=email]:hover{
 input[type=password]:hover{
    background-color: rgb(240, 233, 233);
 }
-.createAccout:hover{
+.createAccount:hover{
     background-color: rgb(206, 171, 83)
 }
 .showBtn:hover{
