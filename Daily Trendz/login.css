@@ -89,7 +89,7 @@ input[type=email], input[type=password], .sign_in, .googleBtn, .createAccount{
 }
 
 .password_section a{
-    color: rgb(12, 131, 216);
+    color: blue;
     text-decoration: none;
     padding-bottom: 3px;
     font-size: 12px;
@@ -97,7 +97,10 @@ input[type=email], input[type=password], .sign_in, .googleBtn, .createAccount{
 }
 
 .password_section a:hover{
-    color:rgb(115, 4, 139)
+    color: purple;
+}
+.password_section a:active{
+    color: red;
 }
 
 input[type=password]{
@@ -118,6 +121,7 @@ input[type=password]{
     display: inline-flex;
     flex-direction: row;
     justify-content: flex-start;
+    gap: 3px;
     padding: 0px;
     margin: 0px;
 }

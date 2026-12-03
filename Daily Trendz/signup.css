@@ -112,16 +112,27 @@ input[type=password]{
     outline: none;
     cursor: pointer;
 }
-.conditionP p{
+
+
+.conditionTxt p{
     font-size: 9px;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     text-align: center;
     text-decoration: none;
 }
 
-.conditionP p a{
+.conditionTxt p a{
      text-decoration: none;
-     color:#5131e0
+     color: blue;
+}
+
+
+.conditionTxt p a:hover{
+    color: purple;
+}
+
+.conditionTxt p a:active{
+    color: red;
 }
 
 
