@@ -1,44 +1,48 @@
 Complete registration journey
-1. Personal identity
-   
-   Name, username, date of birth and country.
-2. Account security
-   
-   Email and password.
-3. Profile creation
-   
-   Profile picture, bio and interests.
-4. Welcome to Circle!
-   
-   Account created → Go to dashboard.
 
-
+Updated Circle registration process
 Step 1 – Personal information
-1. First name
-2. Last name
-3. Username
-4. Date of birth
+- First name
+- Last name
+- Username
+- Date of birth
+  
+  Step 2 – Account security
+- Email address
+- Password
+- Confirm password
+  
+  Step 3 – Interests
+- Select interests (e.g. Technology, Music, Business, Education, Sports)
+- Agree to Terms and Conditions
+  Create My Account
+  
+  Registration complete!
+
+After registration – Profile settings
+
+Complete your profile
+
+Make your Circle profile unique.
 
 
-Step 2 – Account security
-1. Email address
-2. Password
-3. Confirm password
+- Upload profile picture
+- Add a cover photo (optional)
+- Write your About Me
+- Add your country (optional)
+- Add social links (optional)
 
 
-Step 3 – Build your social profile
-1. Profile picture (optional)
-2. Country (optional, useful for discovering people around the world)
-3. Short bio
-4. Interests (technology, music, business, education, sports, etc.)
-5. What are you looking for on Circle?
-   - Making new friends
-   - Professional networking
-   - Learning and sharing knowledge
-   - Finding communities
-   - Business opportunities
-Final step
-Create Account → Welcome to Circle!
+  <!---  <label for="email">Email</label><br>
+                <input type="email" id="email" placeholder="User@gmail.com" autocomplete="email"><br><br>
+                <div class="passwordWrapper">
+                      <label for="password">Password</label> <span><a href="#">Forget Password</a></span>
+                </div> 
+               
 
-
-
+                <input type="password" id="password" placeholder="*********" autocomplete="current-password"><br><br>
+                 <label for="password">Confirm Password</label>
+                  <input type="password" id="confirm_password" placeholder="*********" autocomplete="current-password"><br><br>
+                <button class="continuebtn" type="button" id="signUp">Continue</button><br><br>
+                <hr><br>
+                <button class="googleBtn" type="button" id="googlebtn">Connect with Google</button><br><br>

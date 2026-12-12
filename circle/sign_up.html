@@ -24,7 +24,7 @@
                 and family, and<br> keep conversations going in one place.
             </p>
         </div>
-        <form action="" method="POST" autocomplete="on">
+        <form action="" method="POST" autocomplete="off">
             <div class="section_1">
                 <div class="sec-cont">
                 <p class="p1">Create an account</p>
@@ -35,39 +35,25 @@
                     
                  <div class="nameWrapper">
                     <div class="firstnameWrapper">
-                        <label for="firstName">First name</label><br>
-                        <input type="text" name="Firstname" id="firstname" placeholder="John">
+                        <label for="firstName">First name<sup>*</sup></label><br>
+                        <input type="text" name="Firstname" id="firstname" placeholder="John" minlength="2" maxlength="50">
                     </div>
                     <div class="lastnameWrapper">
-                        <label for="lastName">Last name</label><br>
-                        <input type="text" name="lastname" id="lastname" placeholder="Doe">
+                        <label for="lastName">Last name<sup>*</sup></label><br>
+                        <input type="text" name="lastname" id="lastname" placeholder="Doe" minlength="2"  maxlength="50">
                     </div>
                 </div><br>
 
-                 <label for="username">Username</label><br>
-                        <input type="text" class="username" id="username" placeholder="John@">
+                 <label for="username">Username<sup>*</sup></label><br>
+                        <input type="text" class="username" id="username" placeholder="Johndoe10" minlength="3" maxlength="16">
                 <br><br>
   
 
   
                 <label for="dateOfBirth">Date of Birth<sup>*</sup></label>
-                <input type="date" id="dateOfBirth"><br>
+                <input type="date" id="dob"><br>
                 
-              <!---  <label for="email">Email</label><br>
-                <input type="email" id="email" placeholder="User@gmail.com" autocomplete="email"><br><br>
-                <div class="passwordWrapper">
-                      <label for="password">Password</label> <span><a href="#">Forget Password</a></span>
-                </div> 
-               
-
-                <input type="password" id="password" placeholder="*********" autocomplete="current-password"><br><br>
-                 <label for="password">Confirm Password</label>
-                  <input type="password" id="confirm_password" placeholder="*********" autocomplete="current-password"><br><br>
-                <button class="continuebtn" type="button" id="signUp">Continue</button><br><br>
-                <hr><br>
-                <button class="googleBtn" type="button" id="googlebtn">Connect with Google</button><br><br>
-
-               -->
+            
                 <br>
                 <button class="continuebtn" type="button" id="signUp">Continue</button><br><br>
                 <hr><br>
