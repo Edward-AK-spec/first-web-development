@@ -1,0 +1,44 @@
+Complete registration journey
+1. Personal identity
+   
+   Name, username, date of birth and country.
+2. Account security
+   
+   Email and password.
+3. Profile creation
+   
+   Profile picture, bio and interests.
+4. Welcome to Circle!
+   
+   Account created → Go to dashboard.
+
+
+Step 1 – Personal information
+1. First name
+2. Last name
+3. Username
+4. Date of birth
+
+
+Step 2 – Account security
+1. Email address
+2. Password
+3. Confirm password
+
+
+Step 3 – Build your social profile
+1. Profile picture (optional)
+2. Country (optional, useful for discovering people around the world)
+3. Short bio
+4. Interests (technology, music, business, education, sports, etc.)
+5. What are you looking for on Circle?
+   - Making new friends
+   - Professional networking
+   - Learning and sharing knowledge
+   - Finding communities
+   - Business opportunities
+Final step
+Create Account → Welcome to Circle!
+
+
+

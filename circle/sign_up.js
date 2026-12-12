@@ -19,6 +19,8 @@ signUpBtn.addEventListener("click", () => {
   } 
   else{
       alertBox.textContent = "";
+      localStorage.setItem("firstname", firstName);
+      localStorage.setItem("lastname", lastName);
      
 }
 

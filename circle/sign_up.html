@@ -27,7 +27,7 @@
         <form action="" method="POST" autocomplete="on">
             <div class="section_1">
                 <div class="sec-cont">
-                <h3>Create an account</h3>
+                <p class="p1">Create an account</p>
 
                 <div class="errorMsg" id="displayMsg"></div>
                   
@@ -35,23 +35,29 @@
                     
                  <div class="nameWrapper">
                     <div class="firstnameWrapper">
-                        <label for="firstName">Firstname</label><br>
+                        <label for="firstName">First name</label><br>
                         <input type="text" name="Firstname" id="firstname" placeholder="John">
                     </div>
                     <div class="lastnameWrapper">
-                        <label for="lastName">Lastname</label><br>
+                        <label for="lastName">Last name</label><br>
                         <input type="text" name="lastname" id="lastname" placeholder="Doe">
                     </div>
                 </div><br>
-                <!--
-                <label for="dob">Date of Birth</label>
+
+                 <label for="username">Username</label><br>
+                        <input type="text" class="username" id="username" placeholder="John@">
+                <br><br>
+  
+
+  
+                <label for="dateOfBirth">Date of Birth<sup>*</sup></label>
                 <input type="date" id="dateOfBirth"><br>
-                --->
-                <label for="email">Email</label><br>
+                
+              <!---  <label for="email">Email</label><br>
                 <input type="email" id="email" placeholder="User@gmail.com" autocomplete="email"><br><br>
                 <div class="passwordWrapper">
                       <label for="password">Password</label> <span><a href="#">Forget Password</a></span>
-                </div>
+                </div> 
                
 
                 <input type="password" id="password" placeholder="*********" autocomplete="current-password"><br><br>
@@ -61,7 +67,14 @@
                 <hr><br>
                 <button class="googleBtn" type="button" id="googlebtn">Connect with Google</button><br><br>
 
-               
+               -->
+                <br>
+                <button class="continuebtn" type="button" id="signUp">Continue</button><br><br>
+                <hr><br>
+                <button class="googleBtn" type="button" id="googlebtn">Connect with Google</button><br><br>
+
+                <p class="p2">Step 1 of 3 · Personal information</p>
+
                 </div>
             </div>
         </form>
