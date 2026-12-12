@@ -55,7 +55,7 @@ signUpBtn.addEventListener("click", () => {
       let savedUserName =  localStorage.getItem("username");
       let savedDateOfBirth = localStorage.getItem("dateofbirth");
     
-    console.log(` Firstname: ${savedFirstName}\n lastname: ${savedLastName}\n Username: ${savedUserName}\n Date of birth: ${savedDateOfBirth}\n `);
+    console.log(`Firstname: ${savedFirstName}\n lastname: ${savedLastName}\n Username: ${savedUserName}\n Date of birth: ${savedDateOfBirth}\n `);
   
      
 }
