@@ -7,7 +7,7 @@ function login_btn(e){
     //let createAcc = document.getElementById("signUp");
 
     const emailId ="test@gmail.com";
-    const securePassword = "1234";
+    const securePassword = "123000";
     let alertBox;
 
     if(userEmail === emailId && securePassword === passWord){

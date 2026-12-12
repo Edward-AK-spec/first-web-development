@@ -88,16 +88,17 @@ label{
     font-size: 12px;
 }
 
-input[type]{
+input[type], .googleBtn{
     padding: 9px;
     padding-left: 15px;
     border-radius: 10px;
     border: none;
     text-align: left;
     width: 300px;
-    height: 40px;
+    height: 35px;
     font-size: 12px;
-    background-color:rgb(210, 225, 220);
+  background-color:rgb(210, 225, 220);
+   outline: none;
 
 }
 
@@ -105,6 +106,14 @@ input[type=text]{
     width: 140px;
     height: 40px;
   
+}
+
+input:focus{
+    outline: 1px solid lightgreen;
+}
+
+.googleBtn{
+    text-align: center;
 }
 
 
@@ -115,20 +124,6 @@ input[type=text]{
     
 }
 
-.login_btn{
-     padding: 9px;
-    border-radius: 10px;
-    border: none;
-    text-align: center;
-    width: 300px;
-    height: 40px;
-    background-color:rgb(25, 113, 72);
-    color: white;
-    font-size: 13px;
-    font-weight: bold;
-    text-decoration: none;
-    font-family: Arial, Helvetica, sans-serif;
-}
 
 .passwordWrapper{
     display: flex;
@@ -146,21 +141,20 @@ span a{
     font-family: Arial, Helvetica, sans-serif;
 }
 
-.createbtn{
+.continuebtn{
     padding: 9px;
     border-radius: 10px;
     border: none;
     text-align: center;
     width: 300px;
-    height: 40px;
+    height: 35px;
      background-color:rgb(25, 113, 72);
+       font-size: 11px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
 
 }
-.createbtn a{
-    text-align: center;
-    font-size: 11px;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-}
+
 
 img{
     width: 70px;
