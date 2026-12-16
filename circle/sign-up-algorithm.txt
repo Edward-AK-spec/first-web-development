@@ -46,3 +46,5 @@ Make your Circle profile unique.
                 <button class="continuebtn" type="button" id="signUp">Continue</button><br><br>
                 <hr><br>
                 <button class="googleBtn" type="button" id="googlebtn">Connect with Google</button><br><br>
+
+/^[A-Za-z\s'-]{3,16}.test("Username")/

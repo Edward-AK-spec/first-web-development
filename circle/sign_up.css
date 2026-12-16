@@ -65,18 +65,18 @@ width: 360px;
 height: auto;
 }
 
+
 .container_2{
     padding: 30px;
+     
 }
 
 .container_2 .p1{
     font-size: 15px;
     font-family:Arial, Helvetica, sans-serif;
     font-weight: 100;
-   
     padding-top: 2px;
     padding-bottom: 5px;
-    
 }
 
 .errorMsg{
@@ -107,7 +107,7 @@ input[type], .googleBtn, .username{
     width: 300px;
     height: 35px;
     font-size: 12px;
-  background-color:rgb(210, 225, 220);
+    background-color:rgb(210, 225, 220);
    outline: none;
 
 }
@@ -166,7 +166,6 @@ span a{
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     color: white;
     cursor: pointer;
-
 }
 
 
@@ -185,3 +184,4 @@ img{
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     text-align: center;
 }
+
