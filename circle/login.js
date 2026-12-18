@@ -2,45 +2,45 @@
 function login_btn(e){
     e.preventDefault();
 
-   const userEmail = document.getElementById("email").value.trim().toLowerCase();
+    const userEmail = document.getElementById("email").value.trim().toLowerCase();
     const passWord = document.getElementById("userPass").value;
-    //let createAcc = document.getElementById("signUp");
+    const savedPassword = localStorage.getItem("firstattemptpassword");
+    const savedEmail = localStorage.getItem("emailId");
+    let alertBox =  document.getElementById("displayMsg");
 
-    const emailId ="test@gmail.com";
-    const securePassword = "123000";
-    let alertBox;
 
-    if(userEmail === emailId && securePassword === passWord){
+    if(userEmail === savedEmail && passWord === savedPassword){
         sessionStorage.setItem("loggedin", "true");
-        alertBox = document.getElementById("displayMsg").style.color ="green";
-        setTimeout( ()=> {
+        alertBox.textContent = `Successfully Login`;
+        alertBox.style.color ="green";
+        setTimeout( () => {
             window.location.replace("dashboard.html");
-             alertBox = document.getElementById("displayMsg").textContent = `Sucessfully Login`;
-            return;
-        }, 1000 )
+        }, 2000 )
     } 
+    else if(!savedEmail || !savedPassword){
+        alertBox.textContent = "No account found. Please sign up first. ";
+        alertBox.style.color ="red";
+    }
+    else if(userEmail ==="" && passWord ===""){
+        alertBox.textContent = "Please enter your credentials";
+        alertBox.style.color = "red";
+    }
     else if(userEmail ===""){
-        alertBox = document.getElementById("displayMsg").textContent = `Please enter your email`;
-        return;
-    }
-
-    else if(userEmail === "." ){
-        alertBox = document.getElementById("displayMsg").textContent = `Please check you email`;
-        return;
-    }
+        alertBox.textContent = "Please enter your email";
+        alertBox.style.color = "red";
+    } 
     else if(passWord === ""){
-        alertBox = document.getElementById("displayMsg").textContent = `Please enter your password`;
+        alertBox.textContent = "Please enter your password";
+        alertBox.style.color = "red";
     }
-    
-    
+    else if(userEmail !== savedEmail && passWord !== savedPassword){
+        alertBox.textContent ="Please your credential does not match";
+        alertBox.style.color = "red";
+    }
     else {
-        alertBox = document.getElementById("displayMsg").textContent =`Please carefully enter your credential`;
+        alertBox.textContent ="Invalid credentials";
+        alertBox.style.color = "red";
     }
-    //createAcc.addEventListener("click", () => {
-      //  window.location.href="sign_up.html";
-   // })
-
-
 }
 
 
